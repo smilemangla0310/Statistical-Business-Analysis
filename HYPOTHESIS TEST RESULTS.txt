@@ -1,0 +1,94 @@
+HYPOTHESIS TEST RESULTS
+Dataset: Customer Tenure & Charges Analysis
+
+Significance Level (alpha): 0.05
+
+--------------------------------------------------
+
+Test 1 — Normality Test (Shapiro-Wilk)
+Variable: MonthlyCharges
+
+H0: Data is normally distributed
+H1: Data is not normally distributed
+
+p-value = 1.1492265093812981e-11
+
+Decision:
+p-value < 0.05 → Reject H0
+
+Conclusion:
+MonthlyCharges is NOT normally distributed.
+
+--------------------------------------------------
+
+Test 2 — Pearson Correlation Test
+Variables: Tenure vs TotalCharges
+
+H0: No linear relationship exists
+H1: Linear relationship exists
+
+Correlation coefficient = -0.005676918786421928
+p-value = 0.8992387380065098
+
+Decision:
+p-value > 0.05 → Fail to reject H0
+
+Conclusion:
+No statistically significant linear relationship between Tenure and TotalCharges.
+
+--------------------------------------------------
+
+Test 3 — Two Sample t-test
+Groups: Low Tenure vs High Tenure (based on median split)
+
+t-statistic = 0.1587614939071431
+p-value = 0.8739211482882527
+df = 498
+
+Decision:
+p-value > 0.05 → Fail to reject H0
+
+Conclusion:
+No significant difference in TotalCharges between low and high tenure groups.
+
+--------------------------------------------------
+
+Test 4 — ANOVA Test
+Groups: Contract Types (Month-to-month, One year, Two year)
+
+p-value = 0.9692123527253496
+
+Decision:
+p-value > 0.05 → Fail to reject H0
+
+Conclusion:
+Contract type does not significantly affect MonthlyCharges.
+
+--------------------------------------------------
+
+Confidence Interval (95%)
+
+MonthlyCharges CI:
+Lower = 109.09562173098288
+Upper = 118.1763782690171
+
+TotalCharges CI:
+Lower = 4039.251802679748
+Upper = 4436.512197320251
+
+--------------------------------------------------
+
+Regression Result
+
+Model: Linear Regression (Tenure → TotalCharges)
+R² Score = -0.011931423981704103
+
+Interpretation:
+Model performs worse than predicting the mean.
+Tenure alone is not a good predictor of TotalCharges.
+
+--------------------------------------------------
+
+Final Summary:
+All hypothesis tests indicate weak or non-significant relationships.
+Single-variable regression shows poor predictive power.
